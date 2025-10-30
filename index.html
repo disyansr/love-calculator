@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Love Calculator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  </head>
+<body>
+  <header>
+    <h1>Love Calculator</h1>
+    <nav>
+      <ul>
+        <li><a href="#calculate">Calculate</a></li>
+        <li><a href="#meaning">Meaning</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="calculate" class="calculator">
+      <h2>Let's see your love score!</h2>
+      <p class="tagline">Just for fun, no pressure ♡</p>
+
+      <form id="loveForm">
+        <label for="name1">Your Name</label>
+        <input type="text" id="name1" placeholder="Enter your name">
+
+        <label for="name2">Their Name</label>
+        <input type="text" id="name2" placeholder="Enter their name">
+
+        <button type="submit" id="calculateBtn">♡ Calculate ♡</button>
+      </form>
+
+      <div id="result" class="hidden">
+        <p id="score"></p>
+        <p id="meaningText"></p>
+      </div>
+    </section>
+
+    <section id="meaning" class="meaning-guide">
+      <h2>Meaning of the Result</h2>
+      <ul>
+        <li><strong>80% - 100%</strong>: Perfect match! Love is definitely in the air ♡</li>
+        <li><strong>60% - 79%</strong>: Great chemistry, keep the spark alive!</li>
+        <li><strong>40% - 59%</strong>: Some connection, needs more time to grow~</li>
+        <li><strong>20% - 39%</strong>: Mixed signals, maybe just friends?</li>
+        <li><strong>0% - 19%</strong>: Opposites attract, or maybe not this time...</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with love by Disya ♡</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
